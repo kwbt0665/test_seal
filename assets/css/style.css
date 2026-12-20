@@ -1851,11 +1851,6 @@ footer {
 .useful_features .feature_list li .button.mb0 {
   margin-bottom: 0;
 }
-@media (max-width: 540px) {
-  .useful_features .feature_list li .button {
-    padding: 12px;
-  }
-}
 .useful_features .feature_list li .button p {
   font-size: 1rem;
   font-weight: bold;
@@ -1869,8 +1864,29 @@ footer {
   display: block;
   padding: 16px;
 }
+@media (max-width: 540px) {
+  .useful_features .feature_list li .button a {
+    padding: 12px;
+  }
+}
 .useful_features .feature_list li .button a:hover {
   opacity: 0.7;
+}
+.useful_features .feature_list .only_pc {
+  display: block;
+}
+@media (max-width: 540px) {
+  .useful_features .feature_list .only_pc {
+    display: none;
+  }
+}
+.useful_features .feature_list .only_sp {
+  display: none;
+}
+@media (max-width: 540px) {
+  .useful_features .feature_list .only_sp {
+    display: block;
+  }
 }
 
 /* decosozai */
