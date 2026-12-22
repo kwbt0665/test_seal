@@ -375,7 +375,55 @@
 							<h3>ぷっくり加工 - ぷっくり</h3>	
 							<img class="only_pc" src="assets/img/img_feature_pukkuri_pc.png" alt="ぷっくり加工 - ぷっくり">
 							<img class="only_sp" src="assets/img/img_feature_pukkuri_sp.png" alt="ぷっくり加工 - ぷっくり">
-							<div class="button mb0"><p><a href="manual.html#pukkuri">ぷっくり加工 - ぷっくりについて</a></p></div>
+							<div class="button"><p><a href="manual.html#pukkuri">ぷっくり加工 - ぷっくりについて</a></p></div>
+						</li>
+						<li>
+							<h3>ぷっくり文字</h3>
+							<img class="only_pc" src="assets/img/img_feature_pukkurimoji_pc.png" alt="ぷっくり文字">
+							<img class="only_sp" src="assets/img/img_feature_pukkurimoji_sp.png" alt="ぷっくり文字">
+							<div class="button"><p><a href="manual-sticker.html#pukkuri_moji">ぷっくり文字について</a></p></div>
+						</li>
+						<li>
+							<h3>レインボーカラー</h3>
+							<img class="only_pc" src="assets/img/img_feature_rainbow_pc.png" alt="レインボーカラー">
+							<img class="only_sp" src="assets/img/img_feature_rainbow_sp.png" alt="レインボーカラー">
+							<div class="button"><p><a href="manual.html#rainbow">レインボーカラーについて</a></p></div>
+						</li>
+						<li>
+							<h3>画像合成文字</h3>
+							<img class="only_pc" src="assets/img/img_feature_gousei_pc.png" alt="画像合成文字">
+							<img class="only_sp" src="assets/img/img_feature_gousei_sp.png" alt="画像合成文字">
+							<div class="button"><p><a href="manual.html#image_in_text">画像合成文字について</a></p></div>
+						</li>
+						<li>
+							<h3>デコ素材</h3>
+							<img class="only_pc" src="assets/img/img_feature_deco_pc.png" alt="デコ素材">
+							<img class="only_sp" src="assets/img/img_feature_deco_sp.png" alt="デコ素材">
+							<div class="button deco image-modal-open"><p>デコ素材について</p></div>
+						</li>
+						<li>
+							<h3>背景除去</h3>
+							<img class="only_pc" src="assets/img/img_feature_haikei_pc.png" alt="背景除去">
+							<img class="only_sp" src="assets/img/img_feature_haikei_sp.png" alt="背景除去">
+							<div class="button"><p><a href="manual.html#remove_bg">画像合成文字について</a></p></div>
+						</li>
+						<li>
+							<h3>画像の型抜き</h3>
+							<img class="only_pc" src="assets/img/img_feature_katanuki_pc.png" alt="画像の型抜き">
+							<img class="only_sp" src="assets/img/img_feature_katanuki_sp.png" alt="画像の型抜き">
+							<div class="button"><p><a href="manual.html#crop_image">画像の型抜きについて</a></p></div>
+						</li>
+						<li>
+							<h3>QRコード</h3>
+							<img class="only_pc" src="assets/img/img_feature_qr_pc.png" alt="QRコード">
+							<img class="only_sp" src="assets/img/img_feature_qr_sp.png" alt="QRコード">
+							<div class="button"><p><a href="manual.html#qr_code_item">QRコードについて</a></p></div>
+						</li>
+						<li>
+							<h3>カレンダー</h3>
+							<img class="only_pc" src="assets/img/img_feature_calendar_pc.png" alt="カレンダー">
+							<img class="only_sp" src="assets/img/img_feature_calendar_sp.png" alt="カレンダー">
+							<div class="button mb0"><p><a href="manual.html#calendar_item">カレンダーについて</a></p></div>
 						</li>
 					</ul>
 				</div>
@@ -592,6 +640,19 @@
 			</div>
 		</div>
 
+		<!-- モーダル -->
+		<div class="image-modal">
+			<div class="image-modal-content">
+				<button class="image-modal-close">&times;</button>
+				<picture>
+					<!-- SP -->
+					<source media="(max-width: 767px)" srcset="assets/img/img_deco_modal_sp.jpg">
+					<!-- PC -->
+					<img src="assets/img/img_deco_modal_pc.jpg">
+				</picture>
+			</div>
+		</div>
+
 		<!-- TOPへ -->
 		<div id="page-top"><a href="#top">▲</a></div>
 
@@ -635,6 +696,36 @@ function getParam(name, url) {
 	if (!results[2]) return '';
 	return decodeURIComponent(results[2].replace(/\+/g, " "));
 }
+</script>
+
+<script>
+	const imageModal = document.querySelector('.image-modal');
+	const imageModalOpen = document.querySelector('.image-modal-open');
+	const imageModalClose = document.querySelector('.image-modal-close');
+
+	imageModalOpen.addEventListener('click', () => {
+	imageModal.classList.add('active');
+	document.body.style.overflow = 'hidden';
+	});
+
+	imageModalClose.addEventListener('click', () => {
+	imageModal.classList.remove('active');
+	document.body.style.overflow = '';
+	});
+
+	imageModal.addEventListener('click', (e) => {
+	if (e.target === imageModal) {
+		imageModal.classList.remove('active');
+		document.body.style.overflow = '';
+	}
+	});
+
+	document.addEventListener('keydown', (e) => {
+	if (e.key === 'Escape') {
+		imageModal.classList.remove('active');
+		document.body.style.overflow = '';
+	}
+	});
 </script>
 	</body>
 </html>
