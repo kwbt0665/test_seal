@@ -1848,6 +1848,18 @@ footer {
   border-radius: 28px;
   margin-bottom: 40px;
 }
+.useful_features .feature_list li .button.deco p {
+  cursor: pointer;
+  padding: 16px;
+}
+@media (max-width: 540px) {
+  .useful_features .feature_list li .button.deco p {
+    padding: 12px;
+  }
+}
+.useful_features .feature_list li .button.deco p:hover {
+  color: rgba(0, 0, 0, 0.7);
+}
 .useful_features .feature_list li .button.mb0 {
   margin-bottom: 0;
 }
@@ -1920,12 +1932,18 @@ footer {
 .image-modal .image-modal-content .image-modal-close {
   position: absolute;
   top: -40px;
-  right: 0;
+  right: -5px;
   background: none;
   border: none;
   color: #fff;
-  font-size: 36px;
+  font-size: 30px;
   cursor: pointer;
+}
+@media (max-width: 767px) {
+  .image-modal .image-modal-content .image-modal-close {
+    top: -35px;
+    font-size: 22px;
+  }
 }
 
 .step {

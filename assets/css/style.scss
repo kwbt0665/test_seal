@@ -1920,13 +1920,21 @@ footer{
 			.button{
 				background-color: #fff;
 				border-radius: 28px;
-				padding: 16px;
 				margin-bottom: 40px;
+				&.deco{
+					p{
+						cursor: pointer;
+						padding: 16px;
+						@media (max-width: 540px){
+							padding: 12px;
+						}
+						&:hover{
+							color: rgba( 0, 0, 0, 0.7);
+						}
+					}
+				}
 				&.mb0{
 					margin-bottom: 0;
-				}
-				@media (max-width: 540px){
-					padding: 12px;
 				}
 				p{
 					font-size: 1rem;
@@ -1935,10 +1943,29 @@ footer{
 							font-size: 0.875rem;
 						}
 				}
+				a{
+					display: block;
+					padding: 16px;
+						@media (max-width: 540px){
+						padding: 12px;
+					}
+				}
 				a:hover{
 					opacity: 0.7;
 				}
 			}
+		}
+		.only_pc {
+			display: block;
+				@media (max-width: 540px) {
+					display: none;
+				}
+			}
+		.only_sp{
+			display: none;
+				@media (max-width: 540px) {
+						display: block;
+					}
 		}
 	}
 }
@@ -1970,12 +1997,16 @@ footer{
 		.image-modal-close {
 			position: absolute;
 			top: -40px;
-			right: 0;
+			right: -5px;
 			background: none;
 			border: none;
 			color: #fff;
-			font-size: 36px;
+			font-size: 30px;
 			cursor: pointer;
+			@media (max-width: 767px){
+				top: -35px;
+				font-size: 22px;
+			}
 		}			
 	}
 }
