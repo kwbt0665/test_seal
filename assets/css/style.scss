@@ -2426,7 +2426,7 @@ footer{
 						}
 						@media (max-width: 540px){
 							padding: 15px 7px;
-							//flex: 0 0 calc(50% - 4px);// gapの半分の値
+							flex: 0 0 calc(50% - 4px);// gapの半分の値
 						}
 						&:hover{
 								background-color: #F6FAF9;

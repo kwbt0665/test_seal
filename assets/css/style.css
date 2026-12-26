@@ -2511,6 +2511,7 @@ footer {
 @media (max-width: 540px) {
   .pages .page_content .content_menu_manual .select_menu .choose_method li {
     padding: 15px 7px;
+    flex: 0 0 calc(50% - 4px);
   }
 }
 .pages .page_content .content_menu_manual .select_menu .choose_method li:hover {
