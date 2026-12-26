@@ -67,16 +67,12 @@ $('.acrdBox h2').on('click', function() {
 });
 
 document.addEventListener('DOMContentLoaded', function () {
-
-  fetch('/common/footer.html')
+  // フッターを読み込む
+  fetch('./common/footer.html')
     .then(response => {
-      console.log('ステータス:', response.status);
-      console.log('取得URL:', response.url);
-
       if (!response.ok) {
         throw new Error('フッターの読み込みに失敗しました');
       }
-
       return response.text();
     })
     .then(data => {
