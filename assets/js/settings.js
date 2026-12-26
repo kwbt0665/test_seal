@@ -65,3 +65,21 @@ $('.acrdBox h2').on('click', function() {
     $(this).parent().find('.acrd_cont').slideToggle(300);
     $(this).parent().parent().toggleClass('active');
 });
+
+document.addEventListener('DOMContentLoaded', function () {
+  // フッターを読み込む
+  fetch('/common/footer.html')
+    .then(response => {
+      if (!response.ok) {
+        throw new Error('フッターの読み込みに失敗しました');
+      }
+      return response.text();
+    })
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    })
+    .catch(error => {
+      console.error(error);
+    });
+
+});
